@@ -1,0 +1,81 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files - MNIST dataset can be large
+data/
+*.csv
+*.parquet
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+.vscode/
+
+# VSCode - track settings but exclude workspace files
+.vscode/*.code-workspace
+.vscode/launch.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Results and outputs
+results/
+*.png
+*.jpg
+*.pdf
+
+# Logs
+*.log
+logs/
+
+# Model files - can be large
+models/
+*.h5
+*.keras
+*.pkl
+*.pth
+*.ckpt
+*.pb
+saved_model/
+
+# TensorFlow specific
+*.tfrecord
+*.tflite
+checkpoints/
+tensorboard_logs/
+
+# Training artifacts
+*.npy
+*.npz
